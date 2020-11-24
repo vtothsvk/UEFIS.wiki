@@ -1,4 +1,4 @@
-Both ECDSA signature and JWT token generation can be handled by the **mbedTLS** library included in the arduino core for esp32.
+Both ECDSA signature and JWT token generation can be handled by the [mbedTLS](https://tls.mbed.org/api/index.html) library included in the arduino core for esp32.
 
 ## base64url
 Same as base64 u just substitute the following characters:
