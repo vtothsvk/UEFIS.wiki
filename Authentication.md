@@ -66,3 +66,19 @@ zVmlf/GpsvizFVFU0FarhWlASvFAh2NjC6HwuID31jTU1xfzb3ZfKbwJmQ==
 ```JS
 var deviceSerialNumber = "aaffccffee35ae92"
 ```
+
+inside the **jwt_script** directory:
+```
+node index.js
+```
+
+eg.:
+```
+C:\Users\epic_\Desktop\FEI\bunch of codes\jwt_script>node index.js
+myArgs:  []
+SN: aaffccffee35ae92
+SIGN: 5660673059e2139f1c1264a82be61699a316681a1f054b64d92a94f15b6164bc
+JWT: eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjU2NjA2NzMwNTllMjEzOWYxYzEyNjRhODJiZTYxNjk5YTMxNjY4MWExZjA1NGI2NGQ5MmE5NGYxNWI2MTY0YmMifQ.eyJpYXQiOjE2MDYyMjk5MDMsImV4cCI6MTYwNjMxNjMwMywic3ViIjoiYWFmZmNjZmZlZTM1YWU5MiJ9.8TpkcC4FAlP4grypdPtHSwB-CNwD4mfvdvTvaB5qLoGE6nv0RLbWNG2Q6pYSiUVAIYEZWPCHZRULzxPByYYFxw
+
+C:\Users\epic_\Desktop\FEI\bunch of codes\jwt_script>
+```
