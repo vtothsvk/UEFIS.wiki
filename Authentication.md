@@ -37,3 +37,8 @@ Will generate a **PEM format public key** as a pair to the previously generated 
   "exp": expiring_at_timestamp
 }
 ```
+
+**Signature**:
+```
+ECDSASHA256(base64url(Header).base64url(Claims))
+```
