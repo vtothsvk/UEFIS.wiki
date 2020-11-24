@@ -34,6 +34,8 @@ response example:
 **Imperative to keep deviceId and registrationKey!** 
 (they are needed for the user device registration in the IS so ideally save the whole response)
 
-## Event creation
-
 ## Event
+**POST *add event***
+
+## Event type creation
+Event type is created automatically by an event request on a previously unknown event type
