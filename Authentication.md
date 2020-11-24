@@ -28,3 +28,12 @@ Will generate a **PEM format public key** as a pair to the previously generated 
   "kid": SHA256(public_key)
 }
 ```
+
+**Claim**:
+```
+{
+  "sub": Serial_number,
+  "iat": issued_at_timestamp,
+  "exp": expiring_at_timestamp
+}
+```
