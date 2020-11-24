@@ -36,6 +36,8 @@ response example:
 
 ## Event
 **POST *add event***
+* Authorisation: Bearer Token
+* Token: *your_generated_jwt*
 
 ## Event type creation
 Event type is created automatically by an event request on a previously unknown event type
