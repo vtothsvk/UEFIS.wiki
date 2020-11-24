@@ -10,12 +10,12 @@ U can generate a keypair using **OpenSSL**:
 ```
 openssl ecparam -genkey -name prime256v1 -noout -out private.pem
 ```
-Will generate a **PEM format private key** using the prime256v1 curve.
+generates a **PEM format private key** using the prime256v1 curve
 
 ```
 openssl ec -in private.pem -pubout -out public.pem
 ```
-Will generate a **PEM format public key** as a pair to the previously generated private key
+generates a **PEM format public key** as a pair to the previously generated private key
 
 ## JWT
 * [JSON web token](https://jwt.io)
