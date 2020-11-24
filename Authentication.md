@@ -47,3 +47,16 @@ ECDSASHA256(base64url(Header).base64url(Claims))
 ```
 base64url(Header).base64url(Claims).base64url(Signature)
 ```
+
+**eg.**:
+```
+eyJhbGciOiAiRVMyNTYiLCAidHlwIjogIkpXVCIsICJraWQiOiAiNTY2MDY3MzA1OWUyMTM5ZjFjMTI2NGE4MmJlNjE2OTlhMzE2NjgxYTFmMDU0YjY0ZDkyYTk0ZjE1YjYxNjRiYyJ9.eyJpYXQiOiAxNjA2MTI5NTcwLCJleHAiOiAxNjA2MTI5ODcwLCAic3ViIjogImFhZmZjY2ZmZWUzNWFlOTIifQ.NCzVqWh_pmT7CDnIIaXlP_9-lUCNS2bns5eivaF_WBUzHucRrUglAIblZredT6timUs2uUF74PFTGnq-31TZpg
+```
+
+Public key for verification:
+```
+-----BEGIN PUBLIC KEY-----
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZ1pxQJSJTyTCiO/xVnSgBD2ie2Ow
+zVmlf/GpsvizFVFU0FarhWlASvFAh2NjC6HwuID31jTU1xfzb3ZfKbwJmQ==
+-----END PUBLIC KEY-----
+```
