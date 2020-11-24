@@ -5,5 +5,7 @@ Same as base64 u just substitute the following characters:
 * '=' -> '\0'
 
 ## Signature generation
+![Image of Signature generation](https://i.ibb.co/G3JbxBB/signature.png)
 
 ## JWT generation
+![Image of JWT generation](https://i.ibb.co/Gd1G0D1/jwt.png)
