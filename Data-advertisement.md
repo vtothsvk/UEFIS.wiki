@@ -2,7 +2,7 @@ All the relevant requests are found in the **LogHub API FIE** collection under t
 
 ## Device registration
 **POST *create device***
-```
+```JSON
 {
 	"MacAddress": str(6B hexa mac addr),
 	"SerialNumber": str(device serial number),
