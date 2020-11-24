@@ -42,3 +42,8 @@ Will generate a **PEM format public key** as a pair to the previously generated 
 ```
 ECDSASHA256(base64url(Header).base64url(Claims))
 ```
+
+**Resulting JWT**:
+```
+base64url(Header).base64url(Claims).base64url(Signature)
+```
