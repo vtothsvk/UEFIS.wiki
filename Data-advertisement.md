@@ -3,7 +3,7 @@ All the relevant requests are found in the **LogHub API FIE** collection under t
 ## Device registration
 **POST *create device***
 
-No authentication for device registration
+No auth needed for device registration
 ```JSON
 {
 	"MacAddress": "6B hexa mac addr",
