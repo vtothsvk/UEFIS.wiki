@@ -8,3 +8,7 @@ Welcome to the UEFIS wiki!
    * [Device registration](https://github.com/vtothsvk/UEFIS/wiki/Data-advertisement#device-registration)
    * [Event creation](https://github.com/vtothsvk/UEFIS/wiki/Data-advertisement#event-creation)
    * [Event](https://github.com/vtothsvk/UEFIS/wiki/Data-advertisement#event)
+* [Programming](https://github.com/vtothsvk/UEFIS/wiki/Programming)
+   * [base64url encoding](https://github.com/vtothsvk/UEFIS/wiki/Programming#base64url
+   * [Signature generation](https://github.com/vtothsvk/UEFIS/wiki/Programming#signature-generation)
+   * [JWT generation](https://github.com/vtothsvk/UEFIS/wiki/Programming#jwt-generation)
