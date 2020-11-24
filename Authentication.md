@@ -60,3 +60,9 @@ MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZ1pxQJSJTyTCiO/xVnSgBD2ie2Ow
 zVmlf/GpsvizFVFU0FarhWlASvFAh2NjC6HwuID31jTU1xfzb3ZfKbwJmQ==
 -----END PUBLIC KEY-----
 ```
+
+**Using the attached script to generate a jwt**
+* Edit the **deviceSerialNumber** in **index.js**
+```JS
+var deviceSerialNumber = "aaffccffee35ae92"
+```
