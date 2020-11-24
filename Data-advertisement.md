@@ -32,7 +32,7 @@ response example:
 }
 ```
 
-**Imperative to keep deviceId and registrationKey!** 
+**Imperative to keep *deviceId* and *registrationKey*!** 
 (they are needed for the user device registration in the IS so ideally save the whole response)
 
 ## Event
