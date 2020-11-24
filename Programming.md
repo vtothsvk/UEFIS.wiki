@@ -4,7 +4,7 @@ Both ECDSA signature and JWT token generation can be handled by the [mbedTLS](ht
 Same as base64 u just substitute the following characters:
 * '+' -> '-'
 * '/' -> '_'
-* '=' -> '\0'
+* '=' -> NULL
 
 ## Signature generation
 ![Image of Signature generation](https://i.ibb.co/G3JbxBB/signature.png)
