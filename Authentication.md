@@ -19,3 +19,12 @@ Will generate a **PEM format public key** as a pair to the previously generated 
 
 ## JWT
 * [JSON web token](https://jwt.io)
+
+**Header**:
+```JSON
+{
+  "alg": "ES256",
+  "typ": "JWT",
+  "kid": SHA256(public_key)
+}
+```
