@@ -25,6 +25,6 @@ Will generate a **PEM format public key** as a pair to the previously generated 
 {
   "alg": "ES256",
   "typ": "JWT",
-  "kid": SHA256(public_key)
+  "kid": "SHA256(public_key)"
 }
 ```
