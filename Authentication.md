@@ -5,6 +5,7 @@
 * [Complete ECDSA WiKi](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm)
 
 UEFIS uses private/public keypairs generated using the **prime256v1 curve** (also known as secp256r1).
+
 U can generate a keypair using **OpenSSL**:
 
 ```
