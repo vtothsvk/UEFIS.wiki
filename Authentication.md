@@ -26,7 +26,7 @@ generates a **PEM format public key** as a pair to the previously generated priv
 {
   "alg": "ES256",
   "typ": "JWT",
-  "kid": SHA256(public_key)
+  "kid": std::hex << SHA256(public_key)
 }
 ```
 
