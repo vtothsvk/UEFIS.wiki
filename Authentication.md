@@ -68,7 +68,7 @@ Edit the **deviceSerialNumber** in **index.js**
 var deviceSerialNumber = "aaffccffee35ae92"
 ```
 
-inside the **jwt_script** directory run the **index.js** script (using any js runtime environment, eg: Node JS):
+inside the **jwt_script** directory run the **index.js** script (using any js runtime environment, eg: [Node.js](https://nodejs.org/en/)):
 ```
 node index.js
 ```
