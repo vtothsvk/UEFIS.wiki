@@ -68,7 +68,7 @@ zVmlf/GpsvizFVFU0FarhWlASvFAh2NjC6HwuID31jTU1xfzb3ZfKbwJmQ==
 var deviceSerialNumber = "aaffccffee35ae92"
 ```
 
-inside the **jwt_script** directory:
+inside the **jwt_script** directory run the **index.js** script (using any js runtime environment, eg: Node JS):
 ```
 node index.js
 ```
