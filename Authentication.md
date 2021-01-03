@@ -63,6 +63,7 @@ zVmlf/GpsvizFVFU0FarhWlASvFAh2NjC6HwuID31jTU1xfzb3ZfKbwJmQ==
 ```
 
 **Using the attached script to generate a jwt**
+
 Edit the **deviceSerialNumber** in **index.js**
 ```JS
 var deviceSerialNumber = "aaffccffee35ae92"
